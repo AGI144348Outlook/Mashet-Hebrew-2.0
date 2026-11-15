@@ -1,0 +1,27 @@
+{
+  "schema": "contract000.branch-map.v1",
+  "repository": "AGI144348Outlook/Mashet-Hebrew-2.0",
+  "source_snapshot_date": "2026-11-15",
+  "maintenance_branch": "main",
+  "excluded_root": "Contract000_Audit",
+  "branches": [
+    {
+      "id": 0,
+      "name": "claude/github-claude-code-connection-98qkbx",
+      "folder": "claude%2Fgithub-claude-code-connection-98qkbx",
+      "source_commit": "1865d6b7feffe6311e192134f49b647325e2ceba",
+      "source_tree": "1865d6b7feffe6311e192134f49b647325e2ceba",
+      "entry": "claude%2Fgithub-claude-code-connection-98qkbx/protocols/Contract_ReadMe/Contract000_readme.md",
+      "next_branch_id": 1
+    },
+    {
+      "id": 1,
+      "name": "main",
+      "folder": "main",
+      "source_commit": "1224f5b77a9c27d02dcdb566398c5f4598587ca5",
+      "source_tree": "1224f5b77a9c27d02dcdb566398c5f4598587ca5",
+      "entry": "main/protocols/Contract_ReadMe/Contract000_readme.md",
+      "next_branch_id": 0
+    }
+  ]
+}
